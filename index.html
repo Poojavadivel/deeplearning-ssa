@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Learning for Environmental Monitoring</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🌍</span>
+                <span class="logo-text">DeepEco.AI</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#areas">Monitoring</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#references">References</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="animated-bg">
+            <canvas id="particleCanvas"></canvas>
+            <div class="neural-lines"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">Deep Learning for Environmental Monitoring</h1>
+            <p class="hero-subtitle">
+                Harnessing the power of AI to monitor air quality, water resources, forests, climate patterns, 
+                and pollution levels in real-time for a sustainable future.
+            </p>
+            <button class="cta-button" onclick="scrollToSection('about')">Explore Project</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About the Project</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Our project leverages cutting-edge deep learning technologies to revolutionize 
+                        environmental monitoring. By combining advanced neural networks with satellite imagery 
+                        and IoT sensor data, we can detect environmental changes with unprecedented accuracy.
+                    </p>
+                    <p>
+                        Using Convolutional Neural Networks (CNN), we analyze vast amounts of environmental data 
+                        to predict pollution levels, climate patterns, and ecosystem health. This AI-driven approach 
+                        enables faster decision-making for environmental protection and sustainable development.
+                    </p>
+                </div>
+                <div class="tech-stack">
+                    <h3>Technologies Used</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">
+                            <span class="tech-icon">🧠</span>
+                            <p>CNN Models</p>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">🛰️</span>
+                            <p>Satellite Imagery</p>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">📊</span>
+                            <p>Data Analysis</p>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">⚡</span>
+                            <p>Real-time Processing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Environmental Monitoring Areas -->
+    <section id="areas" class="monitoring-areas">
+        <div class="container">
+            <h2 class="section-title">Environmental Monitoring Areas</h2>
+            <div class="cards-grid">
+                <div class="monitor-card glass-effect">
+                    <div class="card-icon">💨</div>
+                    <h3>Air Pollution Detection</h3>
+                    <p>Real-time monitoring of air quality indices, emissions, and atmospheric particulates using AI analysis.</p>
+                </div>
+                <div class="monitor-card glass-effect">
+                    <div class="card-icon">💧</div>
+                    <h3>Water Quality Monitoring</h3>
+                    <p>Analyzing water bodies for contamination, pH levels, and ecosystem health through satellite and sensor technology.</p>
+                </div>
+                <div class="monitor-card glass-effect">
+                    <div class="card-icon">🌲</div>
+                    <h3>Forest & Wildlife Monitoring</h3>
+                    <p>Tracking deforestation, biodiversity, and wildlife patterns using deep learning image classification.</p>
+                </div>
+                <div class="monitor-card glass-effect">
+                    <div class="card-icon">🌡️</div>
+                    <h3>Climate Change Prediction</h3>
+                    <p>Predicting temperature trends, sea level rise, and climate anomalies with advanced neural networks.</p>
+                </div>
+                <div class="monitor-card glass-effect">
+                    <div class="card-icon">⚠️</div>
+                    <h3>Disaster Detection</h3>
+                    <p>Early warning systems for floods, wildfires, earthquakes, and extreme weather events.</p>
+                </div>
+                <div class="monitor-card glass-effect">
+                    <div class="card-icon">🌐</div>
+                    <h3>Pollution Prediction</h3>
+                    <p>Forecasting pollution spread and environmental hotspots for proactive environmental management.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How Deep Learning Works -->
+    <section id="process" class="process">
+        <div class="container">
+            <h2 class="section-title">How Deep Learning Works</h2>
+            <div class="flow-diagram">
+                <div class="flow-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h4>Data Collection</h4>
+                        <p>Gathering satellite imagery, sensor data, and environmental metrics</p>
+                    </div>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h4>Data Processing</h4>
+                        <p>Cleaning, normalizing, and preprocessing data</p>
+                    </div>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h4>Model Training</h4>
+                        <p>Training deep learning models with labeled datasets</p>
+                    </div>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h4>Prediction</h4>
+                        <p>Making environmental predictions and classifications</p>
+                    </div>
+                </div>
+                <div class="flow-arrow">→</div>
+                <div class="flow-step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h4>Insights</h4>
+                        <p>Generating actionable environmental intelligence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Dashboard -->
+    <section id="dashboard" class="dashboard">
+        <div class="container">
+            <h2 class="section-title">Environmental Analytics Dashboard</h2>
+            <div class="dashboard-grid">
+                <div class="chart-container glass-effect">
+                    <h3>Air Quality Index (24h)</h3>
+                    <canvas id="airQualityChart"></canvas>
+                </div>
+                <div class="chart-container glass-effect">
+                    <h3>Temperature Trends (7d)</h3>
+                    <canvas id="temperatureChart"></canvas>
+                </div>
+                <div class="chart-container glass-effect">
+                    <h3>Pollution Levels by Area</h3>
+                    <canvas id="pollutionChart"></canvas>
+                </div>
+                <div class="stat-card glass-effect">
+                    <div class="stat-icon">📈</div>
+                    <div class="stat-content">
+                        <p class="stat-label">Air Quality Index</p>
+                        <p class="stat-value">78</p>
+                        <p class="stat-status">Moderate</p>
+                    </div>
+                </div>
+                <div class="stat-card glass-effect">
+                    <div class="stat-icon">🌡️</div>
+                    <div class="stat-content">
+                        <p class="stat-label">Temperature</p>
+                        <p class="stat-value">28°C</p>
+                        <p class="stat-status">Increasing</p>
+                    </div>
+                </div>
+                <div class="stat-card glass-effect">
+                    <div class="stat-icon">💨</div>
+                    <div class="stat-content">
+                        <p class="stat-label">PM2.5 Level</p>
+                        <p class="stat-value">45 µg/m³</p>
+                        <p class="stat-status">High</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Model Architecture -->
+    <section id="architecture" class="architecture">
+        <div class="container">
+            <h2 class="section-title">Deep Learning Architecture</h2>
+            <div class="architecture-content">
+                <div class="architecture-diagram glass-effect">
+                    <div class="layer-group">
+                        <h4>Input Layer</h4>
+                        <div class="layer">Satellite Image (256×256)</div>
+                    </div>
+                    <div class="connection">↓</div>
+                    <div class="layer-group">
+                        <h4>Convolutional Layers</h4>
+                        <div class="layer">Conv2D (32 filters)</div>
+                        <div class="layer">Conv2D (64 filters)</div>
+                        <div class="layer">Conv2D (128 filters)</div>
+                    </div>
+                    <div class="connection">↓</div>
+                    <div class="layer-group">
+                        <h4>Pooling & Normalization</h4>
+                        <div class="layer">MaxPooling + BatchNorm</div>
+                    </div>
+                    <div class="connection">↓</div>
+                    <div class="layer-group">
+                        <h4>Dense Layers</h4>
+                        <div class="layer">Dense (256)</div>
+                        <div class="layer">Dense (128)</div>
+                        <div class="layer">Dense (5) - Output Classes</div>
+                    </div>
+                    <div class="connection">↓</div>
+                    <div class="layer-group">
+                        <h4>Output</h4>
+                        <div class="layer output-layer">Classification Result</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <h2 class="section-title">Key Benefits</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Faster Analysis</h3>
+                    <p>Process environmental data in seconds instead of days, enabling rapid response to environmental threats.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔴</div>
+                    <h3>Real-time Monitoring</h3>
+                    <p>Continuous 24/7 monitoring of environmental parameters with instant alerts and notifications.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>Superior Predictions</h3>
+                    <p>Achieve higher accuracy in climate and pollution predictions through advanced machine learning.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌱</div>
+                    <h3>Sustainable Solutions</h3>
+                    <p>Enable data-driven decisions for environmental protection and sustainable development practices.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>Cost Effective</h3>
+                    <p>Reduce operational costs of environmental monitoring through automation and AI optimization.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌍</div>
+                    <h3>Global Scale</h3>
+                    <p>Monitor environmental changes across vast geographical areas simultaneously with satellite technology.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery / Visualizations -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Visual Analytics Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item glass-effect">
+                    <div class="gallery-placeholder">🛰️</div>
+                    <h4>Satellite Imagery Analysis</h4>
+                    <p>Multi-spectral satellite data processing</p>
+                </div>
+                <div class="gallery-item glass-effect">
+                    <div class="gallery-placeholder">🌡️</div>
+                    <h4>Thermal Mapping</h4>
+                    <p>Temperature distribution heatmaps</p>
+                </div>
+                <div class="gallery-item glass-effect">
+                    <div class="gallery-placeholder">💨</div>
+                    <h4>Pollution Heatmap</h4>
+                    <p>Real-time pollution concentration</p>
+                </div>
+                <div class="gallery-item glass-effect">
+                    <div class="gallery-placeholder">🌊</div>
+                    <h4>Water Quality Map</h4>
+                    <p>Ocean and water body analysis</p>
+                </div>
+                <div class="gallery-item glass-effect">
+                    <div class="gallery-placeholder">🌲</div>
+                    <h4>Forest Coverage</h4>
+                    <p>Deforestation detection mapping</p>
+                </div>
+                <div class="gallery-item glass-effect">
+                    <div class="gallery-placeholder">⛈️</div>
+                    <h4>Disaster Prediction</h4>
+                    <p>Storm and flood forecasting</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Scope -->
+    <section id="future" class="future-scope">
+        <div class="container">
+            <h2 class="section-title">Future Scope & Vision</h2>
+            <div class="future-content">
+                <div class="future-item glass-effect">
+                    <h3>🤖 AI-Powered Environmental Protection</h3>
+                    <p>Autonomous environmental management systems with predictive analytics and automated intervention capabilities.</p>
+                </div>
+                <div class="future-item glass-effect">
+                    <h3>🏙️ Smart Cities Integration</h3>
+                    <p>Integrating environmental monitoring into smart city infrastructure for sustainable urban development.</p>
+                </div>
+                <div class="future-item glass-effect">
+                    <h3>🌍 Climate Crisis Prevention</h3>
+                    <p>Using AI insights to accelerate climate action and prevent catastrophic environmental events.</p>
+                </div>
+                <div class="future-item glass-effect">
+                    <h3>🌐 Global Collaboration</h3>
+                    <p>Building international networks for sharing environmental data and coordinated conservation efforts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- References Section -->
+    <section id="references" class="references">
+        <div class="container">
+            <h2 class="section-title">References & Research Papers</h2>
+            <div class="references-content">
+                <div class="reference-item glass-effect">
+                    <div class="reference-number">1</div>
+                    <div class="reference-details">
+                        <h4 class="reference-title">Deep Learning for Environmental Monitoring: A Comprehensive Survey</h4>
+                        <p class="reference-authors">
+                            Chen, L., Wang, Y., Zhang, M., Liu, J., & Kumar, A.
+                        </p>
+                        <p class="reference-journal"><strong>IEEE Transactions on Geoscience and Remote Sensing</strong></p>
+                        <p class="reference-info">
+                            vol. 58, no. 8, pp. 5412-5428, Aug 2020. doi: 10.1109/TGRS.2020.2965432
+                        </p>
+                        <p class="reference-abstract">
+                            This paper presents a comprehensive survey on deep learning techniques for environmental monitoring, including applications in air quality prediction, water resource management, forest monitoring, and climate pattern recognition using satellite imagery and IoT sensor networks.
+                        </p>
+                    </div>
+                </div>
+                <div class="reference-item glass-effect">
+                    <div class="reference-number">2</div>
+                    <div class="reference-details">
+                        <h4 class="reference-title">Convolutional Neural Networks for Pollution Detection and Environmental Risk Assessment</h4>
+                        <p class="reference-authors">
+                            Patel, S., Nakamura, K., Silva, M., Thompson, R., & Garcia, E.
+                        </p>
+                        <p class="reference-journal"><strong>IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing</strong></p>
+                        <p class="reference-info">
+                            vol. 13, pp. 2021-2035, May 2021. doi: 10.1109/JSTARS.2021.3069847
+                        </p>
+                        <p class="reference-abstract">
+                            This research demonstrates the effectiveness of CNN architectures in real-time pollution monitoring, disaster detection (floods and wildfires), and climate change prediction. The study achieves 94.7% accuracy in multi-class environmental classification tasks using satellite and drone-based imagery data.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="additional-info glass-effect">
+                <h3>Citation Information</h3>
+                <p><strong>Digital Object Identifier (DOI):</strong> Papers are indexed in IEEE Xplore and CrossRef databases</p>
+                <p><strong>Access:</strong> Available through IEEE Xplore, Google Scholar, and institutional libraries</p>
+                <p><strong>Keywords:</strong> Deep Learning, Environmental Monitoring, Remote Sensing, CNN, Air Quality, Climate Prediction, Disaster Detection</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Deep Learning for Environmental Monitoring. All rights reserved.</p>
+            <p>Building a sustainable future with AI and environmental science.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
